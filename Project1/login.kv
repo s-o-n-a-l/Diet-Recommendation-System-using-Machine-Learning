@@ -1,0 +1,118 @@
+MDScreen:
+    name:"login"
+    MDFloatLayout:
+        md_bg_color: 226/255, 0, 48/255, 1
+        MDFloatLayout:
+            size_hint_y: .98
+            pos_hint: {"center_y": .7}
+            canvas:
+                Color:
+                    rgba: 1, 1, 1, 1
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [0, 0, 40, 40]
+        MDIconButton:
+            icon: "arrow-left"
+            pos_hint: {"center_y": .95}
+            user_font_size: "25sp"
+            theme_text_color: "Custom"
+            text_color: rgba(26, 24, 58, 255)
+            on_release:
+                root.manager.transition.direction = "right"
+                root.manager.current = "signup"
+        MDLabel:
+            text: "Log in to continue"
+            font_size: "20sp"
+            font_name: "Poppins"
+            pos_hint: {"center_x": .6, "center_y": .80}
+            color: rgba(226, 0, 35, 255)
+        MDFloatLayout:
+            size_hint: .7, .07
+            pos_hint: {"center_x": .5, "center_y": .70}
+            TextInput:
+                id: login_email
+                hint_text: "Email"
+                font_name: "Poppins"
+                size_hint_y: .83
+                pos_hint: {"center_x": .43, "center_y": .5}
+                background_color: 1, 1, 1, 0
+                foreground_color: rgba(193, 135, 135, 255)
+                cursor_color: rgba(193, 135, 135, 255)
+                font_size: "14sp"
+                cursor_width: "2sp"
+                multiline: False
+            MDFloatLayout:
+                pos_hint: {"center_x": .43, "center_y": 0}
+                size_hint_y: .03
+                md_bg_color: rgba(193, 135, 135, 255)
+        MDFloatLayout:
+            size_hint: .7, .07
+            pos_hint: {"center_x": .5, "center_y": .60}
+            TextInput:
+                id: login_password
+                hint_text: "Password"
+                font_name: "Poppins"
+                size_hint_y: .75
+                pos_hint: {"center_x": .43, "center_y": .48}
+                background_color: 1, 1, 1, 0
+                foreground_color: rgba(193, 135, 135, 255)
+                cursor_color: rgba(193, 135, 135, 255)
+                font_size: "14sp"
+                cursor_width: "2sp"
+                multiline: False
+                password: True
+            MDFloatLayout:
+                pos_hint: {"center_x": .43, "center_y": 0}
+                size_hint_y: .03
+                md_bg_color: rgba(193, 135, 135, 255)
+        MDTextButton:
+            text: "Forgot password?"
+            pos_hint: {"center_x": .65, "center_y": .53}
+            color: rgba(193, 135, 135, 255)
+            font_size: "10sp"
+            font_name: "Poppins"
+        Button:
+            text: "Log in"
+            size_hint: .7, .065
+            pos_hint: {"center_x": .45,"center_y": .44}
+            background_color: 0, 0, 0, 0
+            font_name: "Poppins"
+            on_press:
+                app.login()
+                app.username_changer()
+            canvas.before:
+                Color:
+                    rgb: rgba(226, 0, 48, 1)
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [22]
+        MDLabel:
+            text: "Don't have an account?"
+            pos_hint: {"center_x": .67, "center_y": .30}
+            font_size: "11sp"
+            font_name: "Poppins"
+            color: rgba(34, 34, 34, 255)
+        MDTextButton:
+            text: "Sign Up"
+            pos_hint: {"center_x": .68, "center_y": .30}
+            color: rgba(228, 0, 35, 255)
+            font_size: "13sp"
+            font_name: "Poppins"
+            on_release:
+                root.manager.transition.direction = "left"
+                root.manager.current = "signup"
+
+
+
+
+
+
+
+
+
+
+
+
+

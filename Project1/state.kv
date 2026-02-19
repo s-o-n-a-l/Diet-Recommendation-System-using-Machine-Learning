@@ -1,0 +1,72 @@
+MDScreen:
+    name:"state"
+    MDFloatLayout:
+        MDIconButton:
+            icon: "chevron-left"
+            pos_hint: {"center_y": .95}
+            user_font_size: "25sp"
+            theme_text_color: "Custom"
+            text_color: rgba(26, 24, 58, 255)
+            on_release:
+                root.manager.transition.direction = "right"
+                root.manager.current = "menu"
+        MDLabel:
+            text: "Which type of state food"
+            pos_hint: {"center_x": .67, "center_y": .82}
+            font_size: "20sp"
+            font_name: "Poppins"
+            color: rgba(34, 34, 34, 255)
+        MDLabel:
+            text: "you like to eat?"
+            pos_hint: {"center_x": .77, "center_y": .78}
+            font_size: "20sp"
+            font_name: "Poppins"
+            color: rgba(34, 34, 34, 255)
+        Button:
+            text: "Punjab"
+            size_hint: .7, .065
+            pos_hint: {"center_x": .5,"center_y": .62}
+            background_color: 0, 0, 0, 0
+            font_name: "Poppins"
+            canvas.before:
+                Color:
+                    rgb: rgba(226, 0, 48, 1)
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [22]
+            on_release:
+                root.manager.transition.direction = "left"
+                root.manager.current = "planoption"
+        Button:
+            text: "Maharashtra"
+            size_hint: .7, .065
+            pos_hint: {"center_x": .5,"center_y": .5}
+            background_color: 0, 0, 0, 0
+            font_name: "Poppins"
+            canvas.before:
+                Color:
+                    rgb: rgba(226, 0, 48, 1)
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [22]
+            on_release:
+                root.manager.transition.direction = "left"
+                root.manager.current = "PlanOptio"
+        Button:
+            text: "Kerala"
+            size_hint: .7, .065
+            pos_hint: {"center_x": .5,"center_y": .38}
+            background_color: 0, 0, 0, 0
+            font_name: "Poppins"
+            canvas.before:
+                Color:
+                    rgb: rgba(226, 0, 48, 1)
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [22]
+            on_release:
+                root.manager.transition.direction = "left"
+                root.manager.current = "PlanOpti"

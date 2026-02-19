@@ -1,0 +1,31 @@
+MDScreen:
+    name:"pre-splash"
+    MDFloatLayout:
+        md_bg_color: 226/255, 0, 48/255, 1
+        Image:
+            source: "nutrition-plate.png"
+            size_hint: 0.30, 0.30
+            pos_hint: {"center_x": .5, "center_y": .55}
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Ellipse:
+                    size: 130,130
+                    pos: 110, 250
+        MDLabel:
+            text: "Nutrition Guide"
+            pos_hint: {"center_x": .5, "center_y": .2}
+            halign: "center"
+            font_size: "35sp"
+            font_name: "kaushan-script"
+            theme_text_color: "Custom"
+            text_color: 1.0, 1.0, 1.0, 1.0
+
+        MDLabel:
+            text: "FIRST WEALTH IS HEALTH"
+            pos_hint: {"center_x": .5, "center_y": .15}
+            halign: "center"
+            font_size: "13sp"
+            font_name: "open-sans"
+            theme_text_color: "Custom"
+            text_color: 1.0, 1.0, 1.0, 1.0

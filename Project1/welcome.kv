@@ -1,0 +1,49 @@
+MDScreen:
+    name:"welcome"
+    MDFloatLayout:
+        md_bg_color: 226/255, 0, 48/255, 1
+        Image:
+            source: "nutrition-plate.png"
+            size_hint: 0.25, 0.25
+            pos_hint: {"center_x": .5, "center_y": .8}
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Ellipse:
+                    size: 85, 85
+                    pos: 133, 420
+
+        MDLabel:
+            text: "WELCOME TO"
+            pos_hint: {"center_x": .5, "center_y": .65}
+            halign: "center"
+            font_size: "12sp"
+            font_name: "Poppins"
+            theme_text_color: "Custom"
+            text_color: 1.0, 1.0, 1.0, 1.0
+        MDLabel:
+            text: "Nutrition Guide"
+            pos_hint: {"center_x": .5, "center_y": .61}
+            halign: "center"
+            font_size: "22sp"
+            font_name: "Poppins-Bold"
+            theme_text_color: "Custom"
+            text_color: 1.0, 1.0, 1.0, 1.0
+        Button:
+            text: "Get Started"
+            color: rgba(228, 0, 35, 255)
+            background_color: 1, 1, 1, 0
+            size_hint: .6, .080
+            pos_hint: {"center_x": .5,"center_y": .13}
+            font_size: "13sp"
+            font_name: "Poppins"
+            canvas.before:
+                Color:
+                    rgb: 1, 1, 1, 1
+                RoundedRectangle:
+                    size: self.size
+                    pos: self.pos
+                    radius: [19]
+            on_release:
+                root.manager.transition.direction = "left"
+                root.manager.current = "signup"
